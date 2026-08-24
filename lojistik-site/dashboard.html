@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canlı Filo Takip Paneli — ROTAX Lojistik</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Leaflet.js: ücretsiz, API key gerektirmeyen harita kütüphanesi -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dash-shell">
+
+  <!-- ============ SOL MENÜ ============ -->
+  <aside class="dash-side">
+    <div class="logo">ROTAX<span>.</span></div>
+    <nav class="dash-nav">
+      <a href="index.html">← Ana Sayfaya Dön</a>
+      <a class="active">🚚 Canlı Takip</a>
+      <a>🗺️ Rotalar</a>
+      <a>👥 Müşteriler</a>
+      <a>📦 Sevkiyatlar</a>
+      <a>⚙️ Ayarlar</a>
+    </nav>
+  </aside>
+
+  <!-- ============ ORTA: HARİTA ============ -->
+  <main class="dash-main">
+    <div class="dash-topbar">
+      <h1>Canlı Filo Takibi</h1>
+      <div class="live-badge"><span class="dot"></span> CANLI VERİ</div>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><span>Rotadaki Araç</span><b id="kpiYolda">—</b></div>
+      <div class="kpi"><span>Duraktaki Araç</span><b id="kpiDurak">—</b></div>
+      <div class="kpi"><span>Gecikmeli Sevkiyat</span><b id="kpiGecikme">—</b></div>
+      <div class="kpi"><span>Ortalama Hız</span><b id="kpiHiz">— km/s</b></div>
+    </div>
+
+    <div id="map"></div>
+  </main>
+
+  <!-- ============ SAĞ: ARAÇ LİSTESİ ============ -->
+  <aside class="dash-right">
+    <h3>Filodaki Araçlar</h3>
+    <div id="truckList"><!-- script.js tarafından doldurulur --></div>
+  </aside>
+
+</div>
+
+<!-- Leaflet.js kütüphanesi -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+/* =========================================================
+   ROTAX LOJİSTİK — style.css
+   Renk sistemi, tipografi ve ortak bileşenler
+   ========================================================= */
+
+:root{
+  /* --- Renk paleti --- */
+  --asfalt-900:#0E1420;   /* ana koyu zemin */
+  --asfalt-800:#161E2E;   /* panel zemini */
+  --asfalt-700:#212B40;   /* kart zemini / border */
+  --celik-400:#5C7089;    /* ikincil metin, çizgiler */
+  --sinyal-500:#FF7A1A;   /* turuncu GPS sinyal rengi (vurgu) */
+  --sinyal-300:#FFB877;
+  --yol-yesil:#3FCB8C;    /* aktif/rotada rengi */
+  --uyari-kirmizi:#FF5C5C;
+  --beyaz-100:#F4F5F7;
+  --beyaz-060:rgba(244,245,247,.6);
+  --beyaz-030:rgba(244,245,247,.3);
+
+  /* --- Tipografi --- */
+  --font-display:'Space Grotesk', sans-serif;
+  --font-body:'Inter', sans-serif;
+  --font-data:'JetBrains Mono', monospace;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+html{scroll-behavior:smooth;}
+
+body{
+  background:var(--asfalt-900);
+  color:var(--beyaz-100);
+  font-family:var(--font-body);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+img{max-width:100%;display:block;}
+
+.container{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 32px;
+}
+
+/* --- Üst arka plan dokusu: yol çizgileri --- */
+.road-lines{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+  background-image:repeating-linear-gradient(
+    100deg,
+    transparent 0 120px,
+    rgba(255,122,26,.035) 120px 122px
+  );
+}
+
+/* =============== NAVBAR =============== */
+.navbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(14,20,32,.85);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--asfalt-700);
+}
+.navbar .container{
+  display:flex;align-items:center;justify-content:space-between;
+  height:76px;
+}
+.logo{
+  font-family:var(--font-display);
+  font-weight:700;font-size:22px;letter-spacing:.5px;
+  display:flex;align-items:center;gap:8px;
+}
+.logo span{color:var(--sinyal-500);}
+.nav-links{display:flex;gap:36px;font-size:14.5px;color:var(--beyaz-060);}
+.nav-links a:hover{color:var(--beyaz-100);}
+.nav-cta{
+  background:var(--sinyal-500);
+  color:var(--asfalt-900);
+  padding:10px 22px;
+  border-radius:6px;
+  font-weight:600;
+  font-size:14.5px;
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(255,122,26,.35);}
+
+/* =============== HERO =============== */
+.hero{
+  position:relative;z-index:1;
+  padding:120px 0 90px;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;
+}
+.eyebrow{
+  font-family:var(--font-data);
+  font-size:12.5px;letter-spacing:2px;text-transform:uppercase;
+  color:var(--sinyal-500);
+  display:flex;align-items:center;gap:10px;margin-bottom:22px;
+}
+.eyebrow .dot{
+  width:8px;height:8px;border-radius:50%;background:var(--yol-yesil);
+  box-shadow:0 0 0 0 rgba(63,203,140,.6);
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(63,203,140,.5);}
+  70%{box-shadow:0 0 0 10px rgba(63,203,140,0);}
+  100%{box-shadow:0 0 0 0 rgba(63,203,140,0);}
+}
+.hero h1{
+  font-family:var(--font-display);
+  font-size:56px;line-height:1.08;font-weight:700;letter-spacing:-1px;
+  margin-bottom:22px;
+}
+.hero h1 em{color:var(--sinyal-500);font-style:normal;}
+.hero p{
+  color:var(--beyaz-060);font-size:17px;max-width:480px;margin-bottom:34px;
+}
+.hero-actions{display:flex;gap:16px;}
+.btn-primary{
+  background:var(--sinyal-500);color:var(--asfalt-900);
+  padding:14px 26px;border-radius:6px;font-weight:600;font-size:15px;
+  transition:transform .15s ease;
+}
+.btn-primary:hover{transform:translateY(-1px);}
+.btn-ghost{
+  border:1px solid var(--asfalt-700);color:var(--beyaz-100);
+  padding:14px 26px;border-radius:6px;font-weight:600;font-size:15px;
+}
+.btn-ghost:hover{border-color:var(--celik-400);}
+
+/* --- Hero yan panel: mini rota kartı --- */
+.hero-card{
+  background:var(--asfalt-800);
+  border:1px solid var(--asfalt-700);
+  border-radius:14px;
+  padding:26px;
+}
+.hero-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;}
+.hero-card-top span{font-family:var(--font-data);font-size:12px;color:var(--beyaz-060);}
+.route-visual{position:relative;height:150px;margin-bottom:18px;}
+.route-line{
+  position:absolute;top:50%;left:6%;right:6%;height:2px;
+  background:repeating-linear-gradient(90deg, var(--celik-400) 0 8px, transparent 8px 16px);
+}
+.route-point{
+  position:absolute;top:50%;transform:translate(-50%,-50%);
+  width:12px;height:12px;border-radius:50%;
+}
+.route-point.start{left:6%;background:var(--beyaz-100);}
+.route-point.end{left:94%;background:var(--yol-yesil);}
+.truck-marker{
+  position:absolute;top:50%;left:38%;transform:translate(-50%,-50%);
+  width:34px;height:34px;border-radius:50%;
+  background:var(--sinyal-500);
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;
+  box-shadow:0 0 0 8px rgba(255,122,26,.15);
+  animation:drift 4s ease-in-out infinite;
+}
+@keyframes drift{
+  0%,100%{left:30%;}
+  50%{left:52%;}
+}
+.route-meta{display:flex;justify-content:space-between;font-family:var(--font-data);font-size:12.5px;color:var(--beyaz-060);}
+.route-meta b{color:var(--beyaz-100);font-weight:500;}
+
+/* =============== İSTATİSTİK ŞERİDİ =============== */
+.stats{
+  border-top:1px solid var(--asfalt-700);
+  border-bottom:1px solid var(--asfalt-700);
+  padding:36px 0;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  position:relative;z-index:1;
+}
+.stat{text-align:center;border-right:1px solid var(--asfalt-700);}
+.stat:last-child{border-right:none;}
+.stat b{font-family:var(--font-data);font-size:30px;color:var(--sinyal-500);display:block;}
+.stat span{font-size:13px;color:var(--beyaz-060);}
+
+/* =============== SECTION ORTAK =============== */
+.section{padding:100px 0;position:relative;z-index:1;}
+.section-head{max-width:620px;margin-bottom:56px;}
+.section-head .eyebrow{margin-bottom:14px;}
+.section-head h2{
+  font-family:var(--font-display);font-size:36px;font-weight:700;letter-spacing:-.5px;margin-bottom:14px;
+}
+.section-head p{color:var(--beyaz-060);font-size:16px;}
+
+/* =============== HİZMET KARTLARI =============== */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.service-card{
+  background:var(--asfalt-800);
+  border:1px solid var(--asfalt-700);
+  border-radius:14px;padding:32px;
+  transition:border-color .2s ease, transform .2s ease;
+}
+.service-card:hover{border-color:var(--sinyal-500);transform:translateY(-4px);}
+.service-num{font-family:var(--font-data);color:var(--sinyal-500);font-size:13px;margin-bottom:18px;}
+.service-card h3{font-family:var(--font-display);font-size:20px;margin-bottom:10px;}
+.service-card p{color:var(--beyaz-060);font-size:14.5px;}
+
+/* =============== SÜREÇ (nasıl çalışır) =============== */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.process-step{position:relative;padding-top:28px;border-top:2px solid var(--asfalt-700);}
+.process-step b{font-family:var(--font-data);color:var(--sinyal-500);font-size:13px;}
+.process-step h4{font-family:var(--font-display);font-size:17px;margin:10px 0 8px;}
+.process-step p{color:var(--beyaz-060);font-size:14px;}
+
+/* =============== DASHBOARD ÖNİZLEME BANDI =============== */
+.dash-preview{
+  background:linear-gradient(135deg, var(--asfalt-800), var(--asfalt-900));
+  border:1px solid var(--asfalt-700);
+  border-radius:20px;
+  padding:60px;
+  display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;
+}
+.dash-preview h2{font-family:var(--font-display);font-size:30px;margin-bottom:16px;}
+.dash-preview p{color:var(--beyaz-060);margin-bottom:26px;}
+.mini-map{
+  background:var(--asfalt-900);border:1px solid var(--asfalt-700);border-radius:12px;
+  height:220px;position:relative;overflow:hidden;
+}
+.mini-map .grid-bg{
+  position:absolute;inset:0;
+  background-image:linear-gradient(var(--asfalt-700) 1px, transparent 1px),linear-gradient(90deg, var(--asfalt-700) 1px, transparent 1px);
+  background-size:28px 28px;opacity:.4;
+}
+.mini-dot{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--sinyal-500);box-shadow:0 0 0 6px rgba(255,122,26,.18);}
+
+/* =============== YORUM / GÜVEN =============== */
+.trust-strip{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;opacity:.5;font-family:var(--font-data);font-size:13px;letter-spacing:1px;}
+
+/* =============== FOOTER =============== */
+footer{
+  border-top:1px solid var(--asfalt-700);
+  padding:50px 0;position:relative;z-index:1;
+}
+footer .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+footer .foot-links{display:flex;gap:26px;font-size:14px;color:var(--beyaz-060);}
+footer .copyright{font-size:13px;color:var(--celik-400);}
+
+/* =============== DASHBOARD SAYFASI (dashboard.html) =============== */
+.dash-shell{display:grid;grid-template-columns:260px 1fr 300px;min-height:100vh;}
+.dash-side{
+  background:var(--asfalt-800);border-right:1px solid var(--asfalt-700);
+  padding:26px 20px;
+}
+.dash-side .logo{margin-bottom:34px;}
+.dash-nav a{
+  display:flex;align-items:center;gap:10px;
+  padding:11px 12px;border-radius:8px;font-size:14px;color:var(--beyaz-060);
+  margin-bottom:4px;
+}
+.dash-nav a.active, .dash-nav a:hover{background:var(--asfalt-700);color:var(--beyaz-100);}
+
+.dash-main{padding:26px 30px;overflow:hidden;}
+.dash-topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;}
+.dash-topbar h1{font-family:var(--font-display);font-size:22px;}
+.live-badge{
+  font-family:var(--font-data);font-size:12px;color:var(--yol-yesil);
+  display:flex;align-items:center;gap:8px;
+  border:1px solid rgba(63,203,140,.3);padding:6px 14px;border-radius:20px;
+}
+.live-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--yol-yesil);animation:pulse 1.6s infinite;}
+
+#map{height:calc(100vh - 150px);border-radius:14px;border:1px solid var(--asfalt-700);}
+
+.kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px;}
+.kpi{background:var(--asfalt-800);border:1px solid var(--asfalt-700);border-radius:10px;padding:16px;}
+.kpi span{font-size:12.5px;color:var(--beyaz-060);}
+.kpi b{display:block;font-family:var(--font-data);font-size:22px;margin-top:6px;}
+
+.dash-right{
+  background:var(--asfalt-800);border-left:1px solid var(--asfalt-700);
+  padding:24px 20px;overflow-y:auto;
+}
+.dash-right h3{font-family:var(--font-display);font-size:16px;margin-bottom:16px;}
+.truck-item{
+  background:var(--asfalt-900);border:1px solid var(--asfalt-700);border-radius:10px;
+  padding:14px;margin-bottom:12px;cursor:pointer;transition:border-color .15s;
+}
+.truck-item:hover, .truck-item.selected{border-color:var(--sinyal-500);}
+.truck-item-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;}
+.truck-item-top b{font-size:14px;}
+.status-pill{font-family:var(--font-data);font-size:10.5px;padding:2px 8px;border-radius:20px;}
+.status-pill.yolda{background:rgba(63,203,140,.15);color:var(--yol-yesil);}
+.status-pill.durakta{background:rgba(255,122,26,.15);color:var(--sinyal-500);}
+.status-pill.gecikme{background:rgba(255,92,92,.15);color:var(--uyari-kirmizi);}
+.truck-item .meta{font-family:var(--font-data);font-size:11.5px;color:var(--beyaz-060);display:flex;justify-content:space-between;}
+
+/* =============== RESPONSIVE =============== */
+@media(max-width:1000px){
+  .hero{grid-template-columns:1fr;}
+  .services-grid{grid-template-columns:1fr 1fr;}
+  .process{grid-template-columns:1fr 1fr;}
+  .dash-preview{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .dash-shell{grid-template-columns:1fr;}
+  .dash-side, .dash-right{display:none;}
+}
+@media(max-width:640px){
+  .hero h1{font-size:36px;}
+  .services-grid{grid-template-columns:1fr;}
+  .process{grid-template-columns:1fr;}
+  .nav-links{display:none;}
+}

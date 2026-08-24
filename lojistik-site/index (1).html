@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROTAX Lojistik — Kamyon Takip ve Filo Yönetimi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="road-lines"></div>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar">
+  <div class="container">
+    <div class="logo">ROTAX<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hizmetler">Hizmetler</a></li>
+      <li><a href="#surec">Nasıl Çalışır</a></li>
+      <li><a href="#panel">Canlı Panel</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+    </ul>
+    <a href="dashboard.html" class="nav-cta">Canlı Takibi Aç</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero container">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> 247 ARAÇ ŞU AN ROTADA</div>
+    <h1>Her kamyonun <em>tam olarak</em><br>nerede olduğunu bilin.</h1>
+    <p>ROTAX, filonuzu canlı GPS verisiyle haritada izlemenizi, rotaları optimize etmenizi ve müşterilerinize gerçek zamanlı teslimat şeffaflığı sunmanızı sağlar.</p>
+    <div class="hero-actions">
+      <a href="dashboard.html" class="btn-primary">Canlı Paneli İncele</a>
+      <a href="#hizmetler" class="btn-ghost">Hizmetleri Gör</a>
+    </div>
+  </div>
+
+  <div class="hero-card">
+    <div class="hero-card-top">
+      <span>ROTA #TR-4471</span>
+      <span>İstanbul → Ankara</span>
+    </div>
+    <div class="route-visual">
+      <div class="route-line"></div>
+      <div class="route-point start"></div>
+      <div class="route-point end"></div>
+      <div class="truck-marker">🚚</div>
+    </div>
+    <div class="route-meta">
+      <span>Hız: <b>84 km/s</b></span>
+      <span>Tahmini Varış: <b>2s 14dk</b></span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ İSTATİSTİKLER ============ -->
+<section class="stats container">
+  <div class="stat"><b>1.240+</b><span>Aylık Aktif Sefer</span></div>
+  <div class="stat"><b>%98.4</b><span>Zamanında Teslimat Oranı</span></div>
+  <div class="stat"><b>63</b><span>İl Kapsama Alanı</span></div>
+  <div class="stat"><b>7/24</b><span>Canlı İzleme</span></div>
+</section>
+
+<!-- ============ HİZMETLER ============ -->
+<section class="section container" id="hizmetler">
+  <div class="section-head">
+    <div class="eyebrow">HİZMETLERİMİZ</div>
+    <h2>Filonuz için üç temel katman</h2>
+    <p>GPS takibinden müşteri bildirimine kadar tüm lojistik sürecini tek panelden yönetin.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-num">01 — CANLI TAKİP</div>
+      <h3>GPS ile Kamyon Takibi</h3>
+      <p>Her aracın konumunu, hızını ve güzergahını harita üzerinde saniyeler içinde güncellenen verilerle izleyin.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-num">02 — ROTA YÖNETİMİ</div>
+      <h3>Akıllı Rota Optimizasyonu</h3>
+      <p>Trafik, mesafe ve teslimat önceliklerine göre en verimli güzergahı otomatik olarak hesaplayın.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-num">03 — MÜŞTERİ PORTALI</div>
+      <h3>Gerçek Zamanlı Bildirimler</h3>
+      <p>Müşterileriniz gönderilerinin nerede olduğunu ve tahmini varış saatini kendi ekranından takip etsin.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NASIL ÇALIŞIR ============ -->
+<section class="section container" id="surec">
+  <div class="section-head">
+    <div class="eyebrow">SÜREÇ</div>
+    <h2>Dört adımda uçtan uca görünürlük</h2>
+  </div>
+  <div class="process">
+    <div class="process-step">
+      <b>ADIM 01</b>
+      <h4>Araca Cihaz Takılır</h4>
+      <p>Her kamyona GPS verici yerleştirilir ve filo sistemine kaydedilir.</p>
+    </div>
+    <div class="process-step">
+      <b>ADIM 02</b>
+      <h4>Konum Sürekli Aktarılır</h4>
+      <p>Araç konumu, hızı ve durumu belirli aralıklarla merkezi sunucuya iletilir.</p>
+    </div>
+    <div class="process-step">
+      <b>ADIM 03</b>
+      <h4>Panelde Görselleşir</h4>
+      <p>Operasyon ekibi tüm filoyu tek haritada canlı olarak izler.</p>
+    </div>
+    <div class="process-step">
+      <b>ADIM 04</b>
+      <h4>Müşteri Bilgilendirilir</h4>
+      <p>Teslimat durumu ve tahmini varış saati otomatik olarak paylaşılır.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CANLI PANEL TANITIM ============ -->
+<section class="section container" id="panel">
+  <div class="dash-preview">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> CANLI DEMO</div>
+      <h2>Operasyon panelinizi<br>şimdi deneyin</h2>
+      <p>Simüle edilmiş filo verisiyle çalışan canlı takip panelini inceleyin — kamyonların hareketini, rotalarını ve durumlarını gerçek zamanlı görün.</p>
+      <a href="dashboard.html" class="btn-primary">Panele Git →</a>
+    </div>
+    <div class="mini-map">
+      <div class="grid-bg"></div>
+      <div class="mini-dot" style="top:40%;left:30%;"></div>
+      <div class="mini-dot" style="top:65%;left:55%;"></div>
+      <div class="mini-dot" style="top:25%;left:72%;"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer id="iletisim">
+  <div class="container">
+    <div class="logo">ROTAX<span>.</span></div>
+    <ul class="foot-links">
+      <li><a href="#hizmetler">Hizmetler</a></li>
+      <li><a href="dashboard.html">Canlı Panel</a></li>
+      <li><a href="mailto:info@rotaxlojistik.com">info@rotaxlojistik.com</a></li>
+    </ul>
+    <span class="copyright">© 2026 ROTAX Lojistik — Tüm hakları saklıdır.</span>
+  </div>
+</footer>
+
+</body>
+</html>
