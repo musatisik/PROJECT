@@ -4,7 +4,7 @@
 
 **Multilingual restaurant website**
 
-[▶ Live](https://musatisik.github.io/project/restoran/) · [musatisik.com/projeler/restoran](https://musatisik.com/projeler/restoran/)
+[▶ Live](https://musatisik.com/projeler/restoran/)
 
 </div>
 

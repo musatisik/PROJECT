@@ -4,7 +4,7 @@
 
 **AI-powered technical support**
 
-[▶ Live](https://musatisik.github.io/project/chatbot/)
+[▶ Live](https://musatisik.com/projeler/chatbot/)
 
 </div>
 

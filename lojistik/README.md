@@ -13,6 +13,6 @@ A landing page for a logistics company and a live dashboard that shows trucks on
 | `index.html` | Landing page: services, how it works, contact |
 | `dashboard.html` | Live fleet dashboard (Leaflet map) |
 
-▶ **Live:** [https://musatisik.github.io/project/lojistik/](https://musatisik.github.io/project/lojistik/) · [Dashboard](https://musatisik.github.io/project/lojistik/dashboard.html)
+▶ **Live:** [https://musatisik.com/projeler/lojistik/](https://musatisik.com/projeler/lojistik/) · [Dashboard](https://musatisik.com/projeler/lojistik/dashboard.html)
 
 🛠️ HTML · CSS · JavaScript · Leaflet

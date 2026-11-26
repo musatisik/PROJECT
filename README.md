@@ -2,7 +2,7 @@
 
 # 📁 Projects
 
-[![Live](https://img.shields.io/badge/▶_musatisik.github.io/project-0a6a4b?style=for-the-badge)](https://musatisik.github.io/project/)
+[![Live](https://img.shields.io/badge/▶_Live-musatisik.com/projeler-0a6a4b?style=for-the-badge)](https://musatisik.com/#projeler)
 [![musatisik.com](https://img.shields.io/badge/🌐_musatisik.com-2563eb?style=for-the-badge)](https://musatisik.com)
 
 </div>
@@ -13,15 +13,15 @@ My projects in one place. Each folder is a separate project, and the link below 
 
 ### 🚚 [lojistik](lojistik/) – ROTAX Logistics
 Truck tracking website with a live fleet dashboard.
-▶ **[Open site](https://musatisik.github.io/project/lojistik/)** · **[Dashboard](https://musatisik.github.io/project/lojistik/dashboard.html)**
+▶ **[Open site](https://musatisik.com/projeler/lojistik/)** · **[Dashboard](https://musatisik.com/projeler/lojistik/dashboard.html)**
 
 ### 🍽️ [restoran](restoran/) – Restaurant
 Multilingual (CZ/TR/EN) one-page restaurant website.
-▶ **[Open site](https://musatisik.github.io/project/restoran/)**
+▶ **[Open site](https://musatisik.com/projeler/restoran/)**
 
 ### 💬 [chatbot](chatbot/) – Technical Support
 AI-powered technical support chatbot (Flask + Groq).
-▶ **[Open site](https://musatisik.github.io/project/chatbot/)**
+▶ **[Open site](https://musatisik.com/projeler/chatbot/)**
 
 ---
 
