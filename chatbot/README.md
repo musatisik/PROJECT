@@ -4,6 +4,8 @@
 
 **Yapay zekâ destekli teknik destek · Technická podpora s umělou inteligencí · AI-powered technical support**
 
+[▶ Canlı · Živě · Live](https://musatisik.github.io/project/chatbot/)
+
 </div>
 
 **🇹🇷** Bir oyun firması (VDF Games) için teknik destek sohbet botu. Sorular `docs/podpora.md` içindeki destek bilgilerine göre yanıtlanır. Arka uç Flask, yapay zekâ Groq API üzerinden çalışır.

@@ -4,7 +4,7 @@
 
 **Çok dilli restoran sitesi · Vícejazyčný web restaurace · Multilingual restaurant website**
 
-[▶ Canlı · Živě · Live: musatisik.com/projeler/restoran](https://musatisik.com/projeler/restoran/)
+[▶ Canlı · Živě · Live](https://musatisik.github.io/project/restoran/) · [musatisik.com/projeler/restoran](https://musatisik.com/projeler/restoran/)
 
 </div>
 
